@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "io.github.zeroparticles.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ClientLevelMixin",
+    "ParticleEngineMixin",
+    "SingleQuadParticleMixin",
+    "WeatherEffectRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

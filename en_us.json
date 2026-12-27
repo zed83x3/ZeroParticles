@@ -1,0 +1,6 @@
+{
+  "key.category.zeroparticles.main": "ZeroParticles",
+  "key.zeroparticles.toggle": "Toggle particle removal",
+  "message.zeroparticles.on": "ZeroParticles: ON (particles hidden)",
+  "message.zeroparticles.off": "ZeroParticles: OFF (particles shown)"
+}
